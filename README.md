@@ -1,16 +1,41 @@
-## Hi there 👋
+# Jeongmin Hwang
 
-<!--
-**hjm8625/hjm8625** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Hardware Engineer | Computer Architecture | ASIC Design**
 
-Here are some ideas to get you started:
+Undergraduate student at Hanyang University, majoring in Electronic Engineering with a minor in Computer Software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am interested in digital hardware design and computer architecture, with a focus on processor design, ASIC implementation, and hardware-software integration.
+
+## Technical Interests
+
+- Digital Hardware Design & RTL Development
+- Computer Architecture & Processor Design
+- ASIC Design & Physical Implementation
+- Embedded Systems & AI Accelerators
+
+## Programming
+
+- C
+- Python
+- Verilog
+
+## Areas of Experience
+
+**Digital Hardware Design**
+
+Experience in pipelined processor architecture, RTL development, and hardware verification.
+
+**ASIC Physical Design**
+
+Experience with the RTL-to-GDSII design flow, timing analysis, and physical verification.
+
+**Embedded AI Systems**
+
+Experience in neural network deployment on edge AI hardware and inference performance evaluation.
+
+
+
+
+## Contact
+
+- GitHub: [hjm8625](https://github.com/hjm8625)
